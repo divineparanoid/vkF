@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "vkF - антиреклама VK",
+  "version": "0.1.0",
+  "description": "Блокирует отдельные рекламные аудиовставки в веб-плеере ВКонтакте.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "vkf-audio@local",
+      "strict_min_version": "140.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
+  },
+  "permissions": ["declarativeNetRequest"],
+  "content_scripts": [
+    {
+      "matches": ["https://vk.com/*", "https://*.vk.com/*", "https://vk.ru/*", "https://*.vk.ru/*"],
+      "js": ["audio-ads.js"],
+      "run_at": "document_start",
+      "world": "MAIN"
+    }
+  ],
+  "declarative_net_request": {
+    "rule_resources": [
+      { "id": "vk_ad_media", "enabled": true, "path": "rules.json" }
+    ]
+  }
+}
