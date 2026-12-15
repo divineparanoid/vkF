@@ -4,11 +4,12 @@ vkF is an experimental browser extension for blocking separately loaded audio ad
 
 ## Firefox installation
 
-1. Open `about:debugging#/runtime/this-firefox`.
-2. Click **Load Temporary Add-on** and select the Firefox ZIP or `extension/manifest.json`.
-3. Reload your VK tab and start a playlist.
+1. Download the Mozilla-signed `.xpi` from [GitHub Releases](https://github.com/divineparanoid/vkF/releases).
+2. In Firefox, open `about:addons` and click the gear icon.
+3. Choose **Install Add-on From File…**, select the `.xpi`, and confirm installation.
+4. Reload your VK tab and start a playlist.
 
-Firefox removes temporary add-ons when it restarts. The Firefox ZIP is unsigned.
+For local development, open `about:debugging#/runtime/this-firefox`, click **Load Temporary Add-on**, and select the Firefox ZIP or `extension/manifest.json`. Firefox removes temporary add-ons when it restarts.
 
 ## Chrome installation
 
